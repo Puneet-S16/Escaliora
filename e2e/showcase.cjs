@@ -19,6 +19,20 @@ async function run() {
         await page.setViewportSize({width,height:900});
         assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),screen+" overflows at "+width);
         await page.evaluate(()=>window.scrollTo(0,0));
+        if (["dashboard", "overdue-register", "several-complaints"].includes(screen)) {
+          const layout = await page.locator("footer").evaluate(footer => {
+            const rect = footer.getBoundingClientRect();
+            return {
+              mainBottom: document.querySelector("main").getBoundingClientRect().bottom + scrollY,
+              footerTop: rect.top + scrollY,
+              footerBottom: rect.bottom + scrollY,
+              pageBottom: Math.max(innerHeight, document.documentElement.scrollHeight),
+            };
+          });
+          const context = screen + " at " + width + "px: " + JSON.stringify(layout);
+          assert.ok(layout.footerTop >= layout.mainBottom - 1, "Footer overlaps main content: " + context);
+          assert.ok(Math.abs(layout.footerBottom - layout.pageBottom) <= 1, "Footer misses page bottom: " + context);
+        }
         await page.screenshot({path:resolve(out,screen+"-"+width+".png"),fullPage:true});
         if (screen.endsWith("-timeline")) {
           await page.getByRole("region",{name:"Complaint timeline"}).screenshot({path:resolve(out,screen+"-track-"+width+".png")});
@@ -107,7 +121,6 @@ async function run() {
     await row.getByText("Overdue",{exact:true}).waitFor();
     assert.ok((await row.locator("time").innerText()).includes(pastDeadline.slice(0,4)));
     await checkLayout("overdue-register");
-    assert.equal(await page.locator("footer").evaluate(el=>Math.round(el.getBoundingClientRect().bottom)),900);
     await row.getByRole("button",{name:title,exact:true}).click();
     await button("Start company escalation").waitFor();
     await checkLayout("overview");
