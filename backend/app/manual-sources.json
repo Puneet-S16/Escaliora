@@ -1,0 +1,1040 @@
+{
+  "documents": [
+    {
+      "title": "Consumer Protection Act 2019",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+      "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+      "retrieved_at": "2026-11-29T09:04:59.584094+00:00",
+      "version": "Consumer Protection Act 2019",
+      "applicability": "Source review snapshot of 29 November 2026.",
+      "citations": [],
+      "groups": [
+        {
+          "section": "Section 2(5) ? complainant",
+          "members": [
+            "d6df2410585123ee1a5c58fcc1a8117b4565266bede581fdb50a6775483d4199",
+            "3b71b578ed535763d93aa83a5909af892b3dc5b2adba7a053d2be5c4667a760a",
+            "d098257cf1a26d935670fd3ad142ca58ccfbadf9b1d446c33af7f084642c9f2f",
+            "5578e8124409154f6c94f76bdfaddbf55355351322d593e33a813f80e1ecb8cb",
+            "870e66ac555b9247bf395365dba7986869f93d49ad4d71a0a3b5ba7d804f34cb",
+            "d441da9fd6d516db472d690c6aba88295acf55ef2eb69e4b901fd2c072c38f16",
+            "29a6f4c3d4775ab71f2e83675e2a75a98cbb954d0b9c883ad4b2b67c9b06c326",
+            "6d6d4cb0a7c029a82480cf5f4a48c14b62265d60bec35b55d458c31d40781ddb"
+          ]
+        },
+        {
+          "section": "Section 2(7) ? consumer",
+          "members": [
+            "370433f1af7eb6f31ab321783af4ef22e310bc3cb7f9dc737938ac935b040789",
+            "06c0b7a985fa090a04877eaf2e99bfa62a0f931564d5c50880bb5210b2a70dbf",
+            "7d7962eb1db2037b9314a27ae0dea2573e31ca71c501e0b6872640a747ea773a",
+            "5ae4b7cf1b443f82080bee69b98bcd0f2bb818717dd965854fde1cd002228991",
+            "b4f3c305fa822a810902b4af474998b71e2101be39c6709d4e55328f6af837e7",
+            "53f0c26ccb62773fa2a0ff4684a63a039a36ee0bffea065dcf447e0709874b07"
+          ]
+        },
+        {
+          "section": "Section 2(8) ? consumer dispute",
+          "members": [
+            "853e2352aac617add0615f9d9a3231ce5ef81889453bfbab523c5fadc4615a87"
+          ]
+        },
+        {
+          "section": "Section 2(10) ? defect",
+          "members": [
+            "9259c6adae2d1bfc88f6ed178f6a96285396eec0289a2688760767d7c7127b14"
+          ]
+        },
+        {
+          "section": "Section 2(11) ? deficiency",
+          "members": [
+            "a28f98cd07ea457e15a235ec0bfc60b7de9987c37676aacecc5fe20e2e6c7a50",
+            "4f967a6f5ff623c4a4ab169994679dc8dcb3653721392b5639ee78cb2c375815",
+            "0eeda2d5c4709a9a4fc548c68f60b681a4406121837ddb836127508fb4235e68"
+          ]
+        },
+        {
+          "section": "Section 34(2) ? territorial jurisdiction",
+          "members": [
+            "5205290d47101a0881a2c0f2386cea2b369f8b794d603b3aa73369d4ac6bf5b6",
+            "067df64a2fcc9c6bd0317662e44ca8504bb38648679422d4a861eab2a14a2ace",
+            "e989845b57b1a2db04718e0adbdab32ad34d46fd803064d15730a35c09d1c8c5",
+            "3975e8594ee1ddb0bab86fa997bfa3f5d2d3d8b387f5812f30cc2c897bbae578",
+            "2052ab6e7c4bd51acabe7ab5a382221a735c61560e6101e1ba1cdc15881aa4a7"
+          ]
+        },
+        {
+          "section": "Section 35(1) ? filing a complaint",
+          "members": [
+            "977dbaa3b3980c196e4402b6d336de3a68923f1647f79a26ec77b81d502f4f31",
+            "40823de6c4145cef1ce2f5e0154d40087681bbd9873c176e434fe1b7b377230d",
+            "e4f07e5d6d38b3dccc6ebfc16e60ce1d0703ba981a5bd925ef5ddcf806883c98",
+            "98bd6ec1f8ed6629f2bfb531485993e7b09af46faa7d6cce89412ad9dd3f36e2",
+            "d357a027a83213441b2c8c122cb41a2a4a31e5563fe2fadfb3a388da59eacd32",
+            "7316d424376dbc0ee14464e722acf4a46ed7e2402164dae705b1719e935aa202",
+            "3d3142b1c1ea3840f98e93592fa8d0a1422e2a3b18e5217ed295078b70f980ed",
+            "2ca3832dd9ebfb9b00bdb5fd62dad6a526b5c9f3e9796c380209baa0ae3875ab",
+            "5a066586790fffebb53135e2a60326c29f0be49c8b434222937e905cc3466577",
+            "381397ffbcf51b1815b575a1938208fc4ce9dd8809c8f93a1c1a215acafe256a"
+          ]
+        },
+        {
+          "section": "Section 39(1) ? findings and remedies",
+          "members": [
+            "9d250c25022965b137506d947c92c503ab7ef7e54eed5fc8699184942416dca2",
+            "e50b8adbe9addd6064fd3b67095cdb70078c85209f39a351a5e9834e4362dc19",
+            "1b09e298cf5cb747e697a77ac46af5883a7cf7741dbe3b6f7baeca41023d1a3b",
+            "ac3dcd4d5d59c74f94bba4ce20af2c88ce9e14485c99cbc555df9ff10b69efa6",
+            "f3fde46a1dc907ce2733c30332f13e2d5aa4438879816bea1b86828abe3fa78a",
+            "dd5b57d878f7d10df2931ba90b4d8dfe34f46a978e0fc4a88e4a1a5c84d150f0",
+            "6f1f5a8da3e386fb04a39c95a6fcd10550d86f6b33b4dca958c7f43c0644cf90",
+            "8b41e449ea444c29ff563210ace430a11b65e71b68057ad1232ad770a2d2b779"
+          ]
+        },
+        {
+          "section": "Section 69 ? limitation and condonation of delay",
+          "members": [
+            "2e33f328cce4c1601dd1d2c135be5e8c4a754c3f127eea5a9b2111a39fe19bb7",
+            "e860497d8cab57b431ad067a02b25242319193bd28463f41a7f5a6995041aafb",
+            "77748bbcabef27cfc81eb8a58b2cb5626f2044f05e30ecc60d3084c08d37fbce",
+            "d5160ac212a2394092c564297aa6d6cee3ff08dcd02a6bc194018cd63ad3bd4a"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Act corrigendum",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019-corrigendum_1732702741.pdf",
+      "sha256": "3f6edfe5afd9f8b5101d364546afb8b67891ec956af5d6440c979cf2064e73af",
+      "retrieved_at": "2026-11-29T09:05:01.470388+00:00",
+      "version": "Act corrigendum",
+      "applicability": "Source review snapshot of 29 November 2026.",
+      "citations": [],
+      "groups": [
+        {
+          "section": "Corrigendum dated 24 April 2020",
+          "members": [
+            "06e086d45b849d667b983639790466da57a11160be7a5cd581c7dde4198806af"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Act commencement notification",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/Act%20into%20force_1732702865.pdf",
+      "sha256": "636aa9e92a972c1cf556f0421aedf0c181bd2a29bbc37f484917d987cd488ed5",
+      "retrieved_at": "2026-11-29T09:04:59.951092+00:00",
+      "version": "Act commencement notification",
+      "applicability": "Source review snapshot of 29 November 2026.",
+      "citations": [],
+      "groups": [
+        {
+          "section": "S.O. 2351(E) ? commencement of Chapter IV",
+          "members": [
+            "3be668b4ab26697a6c19d4fb07702370738e719ce8c96df3eb1561148f073f8f",
+            "a4d7dfb8a7b7e7c29f49be5581f3bc4a6c121063ba6d04486ad947e6bce23533",
+            "4a77497d75bedc0d83847ef9f43f28db124565e783955f0560f1ab21646b5ba7",
+            "b9b08310a56057152e1f18381f379456ed77d0dc3a5a5ed8daecfde544d23739",
+            "592230eb7f5c7ed1b6999452b81b1776b8622bf5e79148abc32a21a014883ab6"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Act commencement provisions",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/Provisions%20of%20Act%20comes%20into%20force_1732703035.pdf",
+      "sha256": "817a447bb2a35c0394234cc524e13109b2b9936974d239cc353d550ac63609d9",
+      "retrieved_at": "2026-11-29T09:05:00.587543+00:00",
+      "version": "Act commencement provisions",
+      "applicability": "Source review snapshot of 29 November 2026.",
+      "citations": [],
+      "groups": [
+        {
+          "section": "S.O. 2421(E) ? further commencement",
+          "members": [
+            "6d521c0c3b69c8e2359467b1b0e5dd4b887c4b0a99f59f954fd4597084831ae3",
+            "db364510c02766b6b2d00c2b8d33658173c48ceae7d782e9682fe794124c2256",
+            "d7e30265fda6ef3c4182a4efc2206b852b9226971b671b7e6097704f7911ae6f",
+            "690645c20de2803e80c181a05ecbc8252aa02b4e537286d4d311b3ffbc5c2ba6",
+            "26efefe557a637aeeb527d2958451010b5edcfdbbb5d80e40dc5c0f7ef248e66",
+            "f27cae7e247b882667b8f941ec7e2fe7b589a394a8827a8f01c6e2cafd985d60",
+            "aa9d2becd7e3601d4a025a2a501518b0937ccb7c144ceb4b612259f78a1f1e6d",
+            "28b32d1978f4b07086b21e59d25c3d30a728588c6795d43535529f7d8a1824ff",
+            "24a242713b3f9b17f1689488c455791cc34dff9a9473cd55671ba1b4ecf13b6f"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Consumer Commissions and General Rules 2020",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/Consumer%20Commission%20Rules%20%26%20General%20Rules_1732703661.pdf",
+      "sha256": "65b360f6a62bb219ad35742adc48ee669ecda1dd3e28de7cd05f309f9f6f39da",
+      "retrieved_at": "2026-11-29T09:05:02.645326+00:00",
+      "version": "Consumer Commissions and General Rules 2020",
+      "applicability": "Original instrument identification only. Use the applicable later fee schedule.",
+      "citations": [],
+      "groups": [
+        {
+          "section": "Commission Rules ? commencement",
+          "members": [
+            "3e58576bed975ebe59fa9469726941bbc52a567f37b3f14116a5a6b58889f769"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "E-Commerce Rules 2020",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+      "sha256": "3012b37f6f6dba2d29523abf10f43fbb3a503768e578ef0fa02e4b9e4593bd0c",
+      "retrieved_at": "2026-11-29T09:05:03.507675+00:00",
+      "version": "E-Commerce Rules 2020",
+      "applicability": "Selected original provisions as at 29 November 2026. The 2026 amendment commences on 1 January 2027.",
+      "citations": [],
+      "groups": [
+        {
+          "section": "Rule 4(3) ? unfair trade practice",
+          "members": [
+            "f89787b9ec5b1966a7c8461073a86696586d6fed80475baa04e1f5636bcaebae"
+          ]
+        },
+        {
+          "section": "Rule 4(4) ? grievance officer contact details",
+          "members": [
+            "8985b8e7d41a30a513ca404f58c3a5321e5abfc05fdb315738b1d98af0342f92"
+          ]
+        },
+        {
+          "section": "Rule 4(5) ? acknowledgement and redress",
+          "members": [
+            "d60c05b64bc3f429fc028b0d91d23c8057cffb3478b8d6ad2db358281d32ecc0"
+          ]
+        },
+        {
+          "section": "Rule 6(1) ? duties of marketplace sellers",
+          "members": [
+            "803dc84c69491edbe62a63537a4819c1670a8dd740ac35014c5424a80d17dbab"
+          ]
+        },
+        {
+          "section": "Rule 6(3) ? returns and refunds",
+          "members": [
+            "a6655e8776269095d1bc3e766fbd9485fbf614aee68e3ab23b177143506a2128",
+            "bf3d0fd1c5aa24c7dc8442f79af4cd580c4f2e9997f392126e01eae803d11bdc",
+            "4e9ed2a7d9778ea59f5c4d9326866cdfae465c4f753b21e1741c7d050a9c516e"
+          ]
+        },
+        {
+          "section": "Rule 6(4) ? marketplace seller grievance officer",
+          "members": [
+            "644d90ed2f5ce85fe04d843025b4f3aab9f3e66ca5aee1cf2d93944beb31503f",
+            "156f9e8bb80b35abc71190f59bcb1914d3e1ef94419866bb80b6af85918a0083",
+            "051d3e783d1658dcd4e57ef06623c07825200959cb9e442c6460791ced1472c1",
+            "1157f5523f0f6784aa805d5158a3a43e40c9c6c04a6064d9b4dd08606ae44e9c",
+            "03005afdd424262dc0da4a4ffc414a27b9d3bc1869a44add51f74eb99bedc6f7"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "E-Commerce corrigendum",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/Corrigendum%20to%20e%20commerce%20rules_1732704181.pdf",
+      "sha256": "47f56d66c0df51a58694acb8b2833714bd65a85bd781161535708dfa59fb2086",
+      "retrieved_at": "2026-11-29T09:05:03.924183+00:00",
+      "version": "E-Commerce corrigendum",
+      "applicability": "Source review snapshot of 29 November 2026.",
+      "citations": [],
+      "groups": [
+        {
+          "section": "Correction of clause lettering",
+          "members": [
+            "1bf4ab50bd983bf87c1770e36d6586966f53ba5f18b69c80ae7bef2fcf386d0e",
+            "5ae090dc92f3904cf8f5cab9a8226c9f5a8dd00e6b1729da758081da91d766a3",
+            "c3c4364ca6f6ce89e882bdead20bada3ecc0260cafe6507fb61c365925841e26",
+            "95bd8675fc4df33900ac1419204e33b6b55f6242698ccf528a44d1b01dee79e7",
+            "f8df55e25bfa475a900ab1ee42b7cbd7f96df61b3997ec96d635a3aecb9301e6",
+            "c8980a39b6bd024e9f312e097bb2cb55abc0fc7e245a53076cd6356285e2a47d",
+            "5892266bc2c9b13ad553259a0c51e7e68c41cac1de1ff29603535d12fe3f9237"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "E-Commerce Amendment Rules 2021",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/Consumer%20Protection%20%28E-Commerce%29%20%28Amendment%29%20Rules%2C%202021_1732704241.pdf",
+      "sha256": "a7db1f7a8c900e0bc9c7fcb1f2921130ff85e6fac517fb5222efcf76cf559654",
+      "retrieved_at": "2026-11-29T09:05:06.116145+00:00",
+      "version": "E-Commerce Amendment Rules 2021",
+      "applicability": "Source review snapshot of 29 November 2026.",
+      "citations": [],
+      "groups": [
+        {
+          "section": "Rule 2 substituting rule 4(1) ? nodal contact",
+          "members": [
+            "6721b804897cfa6edaf824571a0445f57c40e8002899a30e303fbe0296ca0fa4",
+            "3200a903f66a6353df10661a9535cec66a23cf97176e256f26b83923d07d4d30",
+            "d1c1802b912bb81cd1b8ae68ba4b46e0933670495e309d390fa36ba3270c2342",
+            "ee6c01fcc2ed0081ca667be25e1927a7c719c25769d561a56133407236319285"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "E-Commerce Amendment Rules 2026",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/E%20Commerce%20Amendment%20Rules%202026_1789127949.pdf",
+      "sha256": "78b0b8de1b6c0e9c8b9c639e4b2bc17ec65abcb807b34690529129e2a3014ab3",
+      "retrieved_at": "2026-11-29T09:05:09.779628+00:00",
+      "version": "E-Commerce Amendment Rules 2026",
+      "applicability": "Commencement only. Substantive amendments are future provisions on the snapshot date.",
+      "citations": [],
+      "groups": [
+        {
+          "section": "Rule 1 ? commencement, future amendment",
+          "members": [
+            "3cec83124c859d0c03e6dc570fc7fe0c7b5bbccf6f73443aec23aae4b847b477",
+            "f8ec232c5fc50ffa2e4e3a9928dd5ed73d5adeac4ffe03554d2e948a1cb9d2c0"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Jurisdiction Rules 2021",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/232278_1732705029.pdf",
+      "sha256": "dd22dbfa7ac8bc0ef968765d6cd521ad7a29742afb071b9a919c164f83b765b7",
+      "retrieved_at": "2026-11-29T09:05:07.380954+00:00",
+      "version": "Jurisdiction Rules 2021",
+      "applicability": "Source review snapshot of 29 November 2026.",
+      "citations": [],
+      "groups": [
+        {
+          "section": "Rule 1 ? commencement",
+          "members": [
+            "aa4e7119c7d252ad05d5d11e0c931fda8953b9856ca970d66c7eea42f61d3640",
+            "d8accf44c2a1623369787463058fa487a028810ee9b97352b12267be0701607a",
+            "d85003845400e0d5c746b38ed28375d0937dbe2921a5c56630143dbaf6f31d93"
+          ]
+        },
+        {
+          "section": "Rule 3 ? District Commission jurisdiction",
+          "members": [
+            "7aeb3b1107ba406e70e3c28293082d2679bf4942861a69d35adeda96507c0dd7"
+          ]
+        },
+        {
+          "section": "Rule 4 ? State Commission jurisdiction",
+          "members": [
+            "9f7b4b99342bdb282134ad70d048dcd30fc602700d798e878fd7070e2abcfe98"
+          ]
+        },
+        {
+          "section": "Rule 5 ? National Commission jurisdiction",
+          "members": [
+            "cf4ed927d9c39acc1b22c751fec7e8270421b78542ac7d8baa41abd66baa2162"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Commission Amendment Rules 2022",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/CP_CDRC_AmendmentRules2022_1732705759.pdf",
+      "sha256": "a4a2ff2f7dfa0bc856a1337401003c5d40bbe3ebe510b4a48bc3afdce7ae68d0",
+      "retrieved_at": "2026-11-29T09:05:08.630095+00:00",
+      "version": "Commission Amendment Rules 2022",
+      "applicability": "Historical identification only. The 2022 fee table was replaced in 2023.",
+      "citations": [],
+      "groups": [
+        {
+          "section": "2022 amending instrument ? historical identification",
+          "members": [
+            "0934bf284a899159f2add194bc0bd5172ee7cd3d29a5405ee4e9259ede778476",
+            "7c2c352abe32fa8d672cd4de693820aba3cca0c30826a3eca152059145504048",
+            "8e29233599c47551cb648ad9568549054956b50b33832edd262260ec08893228"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Commission Amendment Rules 2023",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/CDRC%20Amendment%20Rules%202023-1_1732707073.pdf",
+      "sha256": "7984ef2f8f324a46a812705df17586f8f178826108d39c1ce0a9e3a145071f1c",
+      "retrieved_at": "2026-11-29T09:05:10.333013+00:00",
+      "version": "Commission Amendment Rules 2023",
+      "applicability": "Fee schedule substituted by G.S.R. 606(E); review for the snapshot date.",
+      "citations": [],
+      "groups": [
+        {
+          "section": "Rule 2 ? filing fees, rule 7(2) substituted table",
+          "members": [
+            "7e1f805c33a6f16ba8108549e19deb01c67b1de10ed9255d1386f24f49f17e87",
+            "d5ecfa0207662ea56c270206f1227fca81cd6b149be25ebc72847b9b92d88288",
+            "e979684e256ccf5947e1e8da2f50c235a0ce017fd95cbdfccf1d74342a10a0b0",
+            "dcf094f84a9ef5ecb3b471aeea93efadecf2a119e9595c9fea94278fb9449999",
+            "cea1a458c54c4bde07b287caa69b7a87c084636cb21807157a1b7f3f75ce41ad",
+            "35e192f3f3ac5bf4970bd53fd6464eda7a46d587d58b55a7ee418d77b5d744b4"
+          ]
+        },
+        {
+          "section": "Rule 2 ? fee table continued",
+          "members": [
+            "9c9a63bdb7b8c5a3963f3d26053597bae302f0c98a236bbd318a1e65732eee7c"
+          ]
+        },
+        {
+          "section": "Note ? previous fee amendment",
+          "members": [
+            "d152361021d45342dc5d213ffcbd309f45fb9960941eeb0054f2b69e3830ff15",
+            "e92b3557c91666115237bced188cb0c30f8064a9aa45e73f4c616501a4cf751b"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "NCH contact and registration channels",
+      "url": "https://consumerhelpline.gov.in/public/contact",
+      "sha256": "2801d99535052f6ee8b8ae938f37ba6d4ea2958dced520e9c18b51d6336ea7a3",
+      "retrieved_at": "2026-11-29T09:05:09.831717+00:00",
+      "version": "NCH contact and registration channels",
+      "applicability": "Source review snapshot of 29 November 2026.",
+      "citations": [],
+      "groups": [
+        {
+          "section": "NCH email contact",
+          "members": [
+            "c475dfbb6a4271e5370f7f8340f620303f357a21ec1507906c81435b23cbae62"
+          ]
+        },
+        {
+          "section": "NCH grievance registration telephone and hours",
+          "members": [
+            "e2a2fe22198691514d530b3ecb26929ce1a87d8b46059e9ef1919f643b9d7372"
+          ]
+        },
+        {
+          "section": "NCH SMS channel",
+          "members": [
+            "3630cfd5eed919c45dc63c06bf75c1fe7a46ea4f5dbd7026a5509d06a0a9d3f0"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "e-Jagriti Consumer Complaint filing guide, March 2025",
+      "url": "https://e-jagriti.gov.in/static/media/CC_Filing.34e0fc5dd03b1d864cab.pdf",
+      "sha256": "9e666f13c725568493adc74879ed1bb1a2d53e5f56696d58253a8e996c0caf49",
+      "retrieved_at": "2026-11-29T09:05:16.408624+00:00",
+      "version": "e-Jagriti Consumer Complaint filing guide, March 2025",
+      "applicability": "Source review snapshot of 29 November 2026.",
+      "citations": [],
+      "groups": [
+        {
+          "section": "Steps 1 and 2 ? start Consumer Complaint",
+          "members": [
+            "c20a0ac5aa4e3916881b759db8d8d6344d0390e4d1656dda41f2e96f30c348f3",
+            "7c33b313821e0be6a3d0a1b32edb09f7e6e031c299df9fe35ae7d55bdf004149"
+          ]
+        },
+        {
+          "section": "Step 3 ? required documents and applicable fees",
+          "members": [
+            "1ab7656d8a6c68a7ffc791488264eb46cbe7f7abcb3683704c04ac16c96b2092",
+            "0cee2059531ddcdaa40cd43ddcdda4ed084c55591aaddb999a8585bd99bc3235",
+            "336bea8faac1c2a3efa21d157500732f96d050f5dcd18429c6e9728d0c539a85"
+          ]
+        },
+        {
+          "section": "Step 4 ? case details",
+          "members": [
+            "b65e018d453fe726fe6b669533b69e16751612086c964a01a3a681df8e12ab09"
+          ]
+        },
+        {
+          "section": "Step 5 ? party details",
+          "members": [
+            "ac507d0482e8871d277b81f2884d3c1b7d039ee2e12ff6f007b774b2589ae797"
+          ]
+        },
+        {
+          "section": "Step 8 ? document upload",
+          "members": [
+            "464106a98d3f27940572b7eb595769e72cc0b062a0735e848dd0978e75535ccd"
+          ]
+        },
+        {
+          "section": "Steps 10 and 11 ? preview and final submission",
+          "members": [
+            "0f7217f9768e4fcde82569b3b3416f9ab5ab2a61eeda0711987085bb97fc023c",
+            "2227963dd6d9e9ebecec2446a1b815823f59cf0a90ad7cc435e784801e869816"
+          ]
+        },
+        {
+          "section": "Steps 12 and 13 ? reference number",
+          "members": [
+            "1fcdb349d913516938831916354966e8b4d1ca51f23ec7b0b5eb43f18e6b8383",
+            "4b008f27085022bba2d9aa331c220c58f65a308ef8cb2e58f22fe4c40fcc0235"
+          ]
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "citation": "00f1a101dfd473370180e9d05a2052a67951bdb617dd95ad0aacf3e77ae2e210",
+      "metadata": {
+        "title": "Jurisdiction Rules 2021",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/232278_1732705029.pdf",
+        "sha256": "dd22dbfa7ac8bc0ef968765d6cd521ad7a29742afb071b9a919c164f83b765b7",
+        "retrieved_at": "2026-11-29T09:05:07.380954+00:00",
+        "version": "Jurisdiction Rules 2021",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 2",
+        "section": "Rule 5 ? National Commission jurisdiction"
+      },
+      "passage": "5. Jurisdiction of National Commission.—Subject to the other provisions of the Act and in pursuance of proviso to sub-clause (i) of clause (a) of sub-section (1) of section 58, the National Commission shall have jurisdiction to entertain complaints where the value of the goods or services paid as consideration, exceeds two crore rupees."
+    },
+    {
+      "citation": "067df2344caadc318a80d58bf12b0c3a636196902a19afb1b6c4dd02fdcbc0dd",
+      "metadata": {
+        "title": "Consumer Protection Act 2019",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+        "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+        "retrieved_at": "2026-11-29T09:04:59.584094+00:00",
+        "version": "Consumer Protection Act 2019",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 4",
+        "section": "Section 2(10) ? defect"
+      },
+      "passage": "(10) \"defect\" means any fault, imperfection or shortcoming in the quality, quantity, potency, purity or standard which is required to be maintained by or under any law for the time being in force or under any contract, express or implied or as is claimed by the trader in any manner whatsoever in relation to any goods or product and the expression \"defective\" shall be construed accordingly;"
+    },
+    {
+      "citation": "0cb17c92a000fdb871cab9f03be19ffceb6eab5d03c220f74429b770d87d95f0",
+      "metadata": {
+        "title": "e-Jagriti Consumer Complaint filing guide, March 2025",
+        "url": "https://e-jagriti.gov.in/static/media/CC_Filing.34e0fc5dd03b1d864cab.pdf",
+        "sha256": "9e666f13c725568493adc74879ed1bb1a2d53e5f56696d58253a8e996c0caf49",
+        "retrieved_at": "2026-11-29T09:05:16.408624+00:00",
+        "version": "e-Jagriti Consumer Complaint filing guide, March 2025",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 12",
+        "section": "Steps 10 and 11 ? preview and final submission"
+      },
+      "passage": "Consumer Complaint (CC) Step 10: Review the details on the Preview page. 10.1 : Click the \"Edit\" button to correct the respective section’s information. 10.2 : Click \"Submit\" to complete the process. Step 11: Clicking the \"Final Submit\" button will trigger a pop-up asking, \"Are you sure you want to submit? You will not be able to edit the form after submission\"."
+    },
+    {
+      "citation": "1cbcc3dcd476565d646c6f92955e64504e0cbbd2b95a642fddbcb18a144e0e60",
+      "metadata": {
+        "title": "Consumer Protection Act 2019",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+        "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+        "retrieved_at": "2026-11-29T09:04:59.584094+00:00",
+        "version": "Consumer Protection Act 2019",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 21",
+        "section": "Section 39(1) ? findings and remedies"
+      },
+      "passage": "39. (1) Where the District Commission is satisfied that the goods complained against suffer from any of the defects specified in the complaint or that any of the allegations contained in the complaint about the services or any unfair trade practices, or claims for compensation under product liability are proved, it shall issue an order to the opposite party directing him to do one or more of the following, namely:— (a) to remove the defect pointed out by the appropriate laboratory from the goods in question; (b) to replace the goods with new goods of similar description which shall be free from any defect; (c) to return to the complainant the price, or, as the case may be, the charges paid by the complainant along with such interest on such price or charges as may be decided; (d) to pay such amount as may be awarded by it as compensation to the consumer for any loss or injury suffered by the consumer due to the negligence of the opposite party: Provided that the District Commission shall have the power to grant punitive damages in such circumstances as it deems fit; (e) to pay such amount as may be awarded by it as compensation in a product liability action under Chapter VI; (f) to remove the defects in goods or deficiencies in the services in question;"
+    },
+    {
+      "citation": "27396a1a45fa41c10b0041c250b036659a87011fa7c7b96e28a4b7999f24545d",
+      "metadata": {
+        "title": "Consumer Protection Act 2019",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+        "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+        "retrieved_at": "2026-11-29T09:04:59.584094+00:00",
+        "version": "Consumer Protection Act 2019",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 18",
+        "section": "Section 35(1) ? filing a complaint"
+      },
+      "passage": "35. (1) A complaint, in relation to any goods sold or delivered or agreed to be sold or delivered or any service provided or agreed to be provided, may be filed with a District Commission by— Manner in which complaint shall be made. (a) the consumer,— (i) to whom such goods are sold or delivered or agreed to be sold or delivered or such service is provided or agreed to be provided; or (ii) who alleges unfair trade practice in respect of such goods or service; (b) any recognised consumer association, whether the consumer to whom such goods are sold or delivered or agreed to be sold or delivered or such service is provided or agreed to be provided, or who alleges unfair trade practice in respect of such goods or service, is a member of such association or not; (c) one or more consumers, where there are numerous consumers having the same interest, with the permission of the District Commission, on behalf of, or for the benefit of, all consumers so interested; or (d) the Central Government, the Central Authority or the State Government, as the case may be: Provided that the complaint under this sub-section may be filed electronically in such manner as may be prescribed. Explanation.—For the purposes of this sub-section, \"recognised consumer association\" means any voluntary consumer association registered under any law for the time being in force."
+    },
+    {
+      "citation": "2b6b60786916b7e908fdd5c2f27b8ff2a1d14858da534a7a20d66bb25d275bf4",
+      "metadata": {
+        "title": "Jurisdiction Rules 2021",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/232278_1732705029.pdf",
+        "sha256": "dd22dbfa7ac8bc0ef968765d6cd521ad7a29742afb071b9a919c164f83b765b7",
+        "retrieved_at": "2026-11-29T09:05:07.380954+00:00",
+        "version": "Jurisdiction Rules 2021",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 2",
+        "section": "Rule 1 ? commencement"
+      },
+      "passage": "G.S.R. 912(E).—In exercise of the powers conferred by provisos to sub-section (1) of section 34, sub-clause (i) of clause (a) of sub-section (1) of section 47 and sub-clause (i) of clause (a) of sub-section (1) of section 58 read with sub-clauses (o), (x) and (zc) of sub-section (2) of section 101 of the Consumer Protection Act, 2019 (35 of 2019), the Central Government hereby makes the following rules, namely:-- 1. Short title and commencement.—(1) These rules may be called the Consumer Protection (Jurisdiction of the District Commission, the State Commission and the National Commission) Rules, 2021. (2) They shall come into force on the date of their publication in the official gazette."
+    },
+    {
+      "citation": "3514253f0d81f3d8c8ed2b4463e0ad1ad62a7f6d9dc87fc1b440adfb67eb86f3",
+      "metadata": {
+        "title": "Commission Amendment Rules 2022",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CP_CDRC_AmendmentRules2022_1732705759.pdf",
+        "sha256": "a4a2ff2f7dfa0bc856a1337401003c5d40bbe3ebe510b4a48bc3afdce7ae68d0",
+        "retrieved_at": "2026-11-29T09:05:08.630095+00:00",
+        "version": "Commission Amendment Rules 2022",
+        "applicability": "Historical identification only. The 2022 fee table was replaced in 2023.",
+        "location": "page 2",
+        "section": "2022 amending instrument ? historical identification"
+      },
+      "passage": "New Delhi, the 20th December, 2022 G.S.R. 892(E).—In exercise of the powers conferred by sub-section(1) and clauses (q) and (zj) of sub-section (2) of section 101 of the Consumer Protection Act, 2019 (35 of 2019), the Central Government hereby makes the following rules to amend the Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020, namely:- 1. (1) These rules may be called the Consumer Protection (Consumer Disputes Redressal Commissions) Amendment Rules, 2022."
+    },
+    {
+      "citation": "39d5710302d3e191d221889acad5390eec872fd2c4f26332cea51379a067c35c",
+      "metadata": {
+        "title": "Commission Amendment Rules 2023",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CDRC%20Amendment%20Rules%202023-1_1732707073.pdf",
+        "sha256": "7984ef2f8f324a46a812705df17586f8f178826108d39c1ce0a9e3a145071f1c",
+        "retrieved_at": "2026-11-29T09:05:10.333013+00:00",
+        "version": "Commission Amendment Rules 2023",
+        "applicability": "Fee schedule substituted by G.S.R. 606(E); review for the snapshot date.",
+        "location": "page 3",
+        "section": "Note ? previous fee amendment"
+      },
+      "passage": "Note: The principal rules were published in the Gazette of India, Extraordinary, Part-II, Section 3, Sub-section (i) vide number G.S.R.448(E), dated the 15th July, 2020 and was last amended vide notification number G.S.R. 892(E), dated the 21st December, 2022."
+    },
+    {
+      "citation": "3bcd429900e9e8cdfafba1afaacd8094a07ac68ecd550bfdc6fc443145632ade",
+      "metadata": {
+        "title": "Consumer Protection Act 2019",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+        "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+        "retrieved_at": "2026-11-29T09:04:59.584094+00:00",
+        "version": "Consumer Protection Act 2019",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 2",
+        "section": "Section 2(5) ? complainant"
+      },
+      "passage": "(5) \"complainant\" means— (i) a consumer; or (ii) any voluntary consumer association registered under any law for the time being in force; or (iii) the Central Government or any State Government; or (iv) the Central Authority; or (v) one or more consumers, where there are numerous consumers having the same interest; or (vi) in case of death of a consumer, his legal heir or legal representative; or (vii) in case of a consumer being a minor, his parent or legal guardian;"
+    },
+    {
+      "citation": "4acfabfa3d04a6f71368987a32507b7b85a9e958b097e119cbed0c9bcd064b16",
+      "metadata": {
+        "title": "e-Jagriti Consumer Complaint filing guide, March 2025",
+        "url": "https://e-jagriti.gov.in/static/media/CC_Filing.34e0fc5dd03b1d864cab.pdf",
+        "sha256": "9e666f13c725568493adc74879ed1bb1a2d53e5f56696d58253a8e996c0caf49",
+        "retrieved_at": "2026-11-29T09:05:16.408624+00:00",
+        "version": "e-Jagriti Consumer Complaint filing guide, March 2025",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 13",
+        "section": "Steps 12 and 13 ? reference number"
+      },
+      "passage": "Consumer Complaint (CC) Step 12: Selecting \"Yes\" will generate a reference number and submit the case to the respective commission. Step 13 : Upon clicking on “Print button” will generate a reference number, date of filing, commission name etc."
+    },
+    {
+      "citation": "4dc6bbc9ac07797c83e21abca904bc5bfa559eebb5648b11963586850ba08bc5",
+      "metadata": {
+        "title": "e-Jagriti Consumer Complaint filing guide, March 2025",
+        "url": "https://e-jagriti.gov.in/static/media/CC_Filing.34e0fc5dd03b1d864cab.pdf",
+        "sha256": "9e666f13c725568493adc74879ed1bb1a2d53e5f56696d58253a8e996c0caf49",
+        "retrieved_at": "2026-11-29T09:05:16.408624+00:00",
+        "version": "e-Jagriti Consumer Complaint filing guide, March 2025",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 2",
+        "section": "Steps 1 and 2 ? start Consumer Complaint"
+      },
+      "passage": "Step 1: Navigate to the dashboard and select \"File New Case\" from the left menu. Step 2: Choose \"Consumer Complaint\" from the list of case types in the selection menu."
+    },
+    {
+      "citation": "5690fca9cc8e282c6d28f462f44dd36c586bb8b246639b0fe8034a24cdc1fba4",
+      "metadata": {
+        "title": "Consumer Commissions and General Rules 2020",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/Consumer%20Commission%20Rules%20%26%20General%20Rules_1732703661.pdf",
+        "sha256": "65b360f6a62bb219ad35742adc48ee669ecda1dd3e28de7cd05f309f9f6f39da",
+        "retrieved_at": "2026-11-29T09:05:02.645326+00:00",
+        "version": "Consumer Commissions and General Rules 2020",
+        "applicability": "Original instrument identification only. Use the applicable later fee schedule.",
+        "location": "page 9",
+        "section": "Commission Rules ? commencement"
+      },
+      "passage": "1. Short title and commencement.— (1) These rules may be called the Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020. (2) They shall come into force on the 20th day of July,2020. 2. Definitions. —(1) ln these rules, unless the context otherwise requires,—"
+    },
+    {
+      "citation": "796a3dc4c1ba764fe5bb46e0913cc019310137c55cef31a0b1d72afb26ce14f8",
+      "metadata": {
+        "title": "Act commencement notification",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/Act%20into%20force_1732702865.pdf",
+        "sha256": "636aa9e92a972c1cf556f0421aedf0c181bd2a29bbc37f484917d987cd488ed5",
+        "retrieved_at": "2026-11-29T09:04:59.951092+00:00",
+        "version": "Act commencement notification",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 2",
+        "section": "S.O. 2351(E) ? commencement of Chapter IV"
+      },
+      "passage": "New Delhi, the 15th July, 2020 S.O. 2351(E).—In exercise of the powers conferred by sub-section (3) of section 1 of the Consumer Protection Act, 2019 (35 of 2019), the Central Government hereby appoints the 20th day of July, 2020 as the date on which the following provisions of the said Act shall come into force, namely:- Chapter Sections I Section 2 [Except clauses (4), (13), (14), (16), (40)] II Sections 3 to 9 (both inclusive); IV Sections 28 to 73 (both inclusive); [Except sub-clause (iv) of clause (a) of sub-section (1) of section 58.] V Sections 74 to 81 (both inclusive);"
+    },
+    {
+      "citation": "85835dbaa1c0f874bf453af5e4b12b50bd7ce98bf7d68d00dbe04ce19999d9a8",
+      "metadata": {
+        "title": "Act corrigendum",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019-corrigendum_1732702741.pdf",
+        "sha256": "3f6edfe5afd9f8b5101d364546afb8b67891ec956af5d6440c979cf2064e73af",
+        "retrieved_at": "2026-11-29T09:05:01.470388+00:00",
+        "version": "Act corrigendum",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 1",
+        "section": "Corrigendum dated 24 April 2020"
+      },
+      "passage": "In the Consumer Protection Act, 2019 (No. 35 of 2019) as published in the Gazette of India, Extraordinary, Part II, Section 1, dated the 9th August, 2019 (Issue No. 54) at page No. 20, in lines 12-13, for “sub-sections (1) and (2)”, read “sub-sections (2) and (3)”."
+    },
+    {
+      "citation": "86c14f30157cc6a1344edae5563595c78f7b9a2150d7321346652973ae32b78f",
+      "metadata": {
+        "title": "E-Commerce Rules 2020",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+        "sha256": "3012b37f6f6dba2d29523abf10f43fbb3a503768e578ef0fa02e4b9e4593bd0c",
+        "retrieved_at": "2026-11-29T09:05:03.507675+00:00",
+        "version": "E-Commerce Rules 2020",
+        "applicability": "Selected original provisions as at 29 November 2026. The 2026 amendment commences on 1 January 2027.",
+        "location": "page 9",
+        "section": "Rule 4(5) ? acknowledgement and redress"
+      },
+      "passage": "(5) Every e-commerce entity shall ensure that the grievance officer referred to in sub-rule (4) acknowledges the receipt of any consumer complaint within forty-eight hours and redresses the complaint within one month from the date of receipt of the complaint."
+    },
+    {
+      "citation": "8e8b6de5f1c217ae704a8f2e2ce03ab6f45aa073709109c1c3891e86e4160a98",
+      "metadata": {
+        "title": "NCH contact and registration channels",
+        "url": "https://consumerhelpline.gov.in/public/contact",
+        "sha256": "2801d99535052f6ee8b8ae938f37ba6d4ea2958dced520e9c18b51d6336ea7a3",
+        "retrieved_at": "2026-11-29T09:05:09.831717+00:00",
+        "version": "NCH contact and registration channels",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "Call to Register Your Grievance",
+        "section": "NCH grievance registration telephone and hours"
+      },
+      "passage": "📞 1800 11 4000 or 1915 Available daily except national holidays, 08:00 AM – 08:00 PM"
+    },
+    {
+      "citation": "966338bfceef63a103bf573bc2bd858168b83957f9f28765f9bef896ad6b1612",
+      "metadata": {
+        "title": "NCH contact and registration channels",
+        "url": "https://consumerhelpline.gov.in/public/contact",
+        "sha256": "2801d99535052f6ee8b8ae938f37ba6d4ea2958dced520e9c18b51d6336ea7a3",
+        "retrieved_at": "2026-11-29T09:05:09.831717+00:00",
+        "version": "NCH contact and registration channels",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "Email ID",
+        "section": "NCH email contact"
+      },
+      "passage": "nch-ca[at]gov[dot]in"
+    },
+    {
+      "citation": "98619c73536dba3238f5ac9f4c5efaa4362f8bff6c8b468a3946fbff1b7b5f69",
+      "metadata": {
+        "title": "e-Jagriti Consumer Complaint filing guide, March 2025",
+        "url": "https://e-jagriti.gov.in/static/media/CC_Filing.34e0fc5dd03b1d864cab.pdf",
+        "sha256": "9e666f13c725568493adc74879ed1bb1a2d53e5f56696d58253a8e996c0caf49",
+        "retrieved_at": "2026-11-29T09:05:16.408624+00:00",
+        "version": "e-Jagriti Consumer Complaint filing guide, March 2025",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 4",
+        "section": "Step 4 ? case details"
+      },
+      "passage": "Consumer Complaint (CC) Step 4 4.1: In “Case Details” enter the amount paid for the service, claim amount, date of cause of action, state, district, case category, and subcategory. 4.2: Click \"Next\" to proceed."
+    },
+    {
+      "citation": "9b12cd30a5d43d7dafc90b245cf2b643f0fc772b276024b066f8f3acf5803eae",
+      "metadata": {
+        "title": "E-Commerce Amendment Rules 2026",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/E%20Commerce%20Amendment%20Rules%202026_1789127949.pdf",
+        "sha256": "78b0b8de1b6c0e9c8b9c639e4b2bc17ec65abcb807b34690529129e2a3014ab3",
+        "retrieved_at": "2026-11-29T09:05:09.779628+00:00",
+        "version": "E-Commerce Amendment Rules 2026",
+        "applicability": "Commencement only. Substantive amendments are future provisions on the snapshot date.",
+        "location": "page 5",
+        "section": "Rule 1 ? commencement, future amendment"
+      },
+      "passage": "1. Short title and commencement – (1) These rules may be called the Consumer Protection (E-Commerce) (Amendment) Rules, 2026. (2) They shall come into force with effect from 1st January, 2027."
+    },
+    {
+      "citation": "9e86284947578543d838c4f3f5aa637ee39f5a6cfc259c21850615bdeb02f898",
+      "metadata": {
+        "title": "Consumer Protection Act 2019",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+        "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+        "retrieved_at": "2026-11-29T09:04:59.584094+00:00",
+        "version": "Consumer Protection Act 2019",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 4",
+        "section": "Section 2(11) ? deficiency"
+      },
+      "passage": "(11) \"deficiency\" means any fault, imperfection, shortcoming or inadequacy in the quality, nature and manner of performance which is required to be maintained by or under any law for the time being in force or has been undertaken to be performed by a person in pursuance of a contract or otherwise in relation to any service and includes— (i) any act of negligence or omission or commission by such person which causes loss or injury to the consumer; and (ii) deliberate withholding of relevant information by such person to the consumer;"
+    },
+    {
+      "citation": "a1011cb4a4da52a8cd8d5a9694b2214282a8df02714ad67649dacf94f206e6fa",
+      "metadata": {
+        "title": "Consumer Protection Act 2019",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+        "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+        "retrieved_at": "2026-11-29T09:04:59.584094+00:00",
+        "version": "Consumer Protection Act 2019",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 3",
+        "section": "Section 2(7) ? consumer"
+      },
+      "passage": "(7) \"consumer\" means any person who— (i) buys any goods for a consideration which has been paid or promised or partly paid and partly promised, or under any system of deferred payment and includes any user of such goods other than the person who buys such goods for consideration paid or promised or partly paid or partly promised, or under any system of deferred payment, when such use is made with the approval of such person, but does not include a person who obtains such goods for resale or for any commercial purpose; or (ii) hires or avails of any service for a consideration which has been paid or promised or partly paid and partly promised, or under any system of deferred payment and includes any beneficiary of such service other than the person who hires or avails of the services for consideration paid or promised, or partly paid and partly promised, or under any system of deferred payment, when such services are availed of with the approval of the first mentioned person, but does not include a person who avails of such service for any commercial purpose. Explanation.—For the purposes of this clause,— (a) the expression \"commercial purpose\" does not include use by a person of goods bought and used by him exclusively for the purpose of earning his livelihood, by means of self-employment; (b) the expressions \"buys any goods\" and \"hires or avails any services\" includes offline or online transactions through electronic means or by teleshopping or direct selling or multi-level marketing;"
+    },
+    {
+      "citation": "a349f0bfb6de28de92b95b9527c6e64e0a615a2319acffbbc974d1a21bd39cbf",
+      "metadata": {
+        "title": "NCH contact and registration channels",
+        "url": "https://consumerhelpline.gov.in/public/contact",
+        "sha256": "2801d99535052f6ee8b8ae938f37ba6d4ea2958dced520e9c18b51d6336ea7a3",
+        "retrieved_at": "2026-11-29T09:05:09.831717+00:00",
+        "version": "NCH contact and registration channels",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "Register via SMS",
+        "section": "NCH SMS channel"
+      },
+      "passage": "Send SMS to 8800001915 and we will get back to you."
+    },
+    {
+      "citation": "a7f788545de01df1cc4188936fd70c17738aa5562caf0a2b7cf3aa5a5cd15967",
+      "metadata": {
+        "title": "Act commencement provisions",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/Provisions%20of%20Act%20comes%20into%20force_1732703035.pdf",
+        "sha256": "817a447bb2a35c0394234cc524e13109b2b9936974d239cc353d550ac63609d9",
+        "retrieved_at": "2026-11-29T09:05:00.587543+00:00",
+        "version": "Act commencement provisions",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 2",
+        "section": "S.O. 2421(E) ? further commencement"
+      },
+      "passage": "New Delhi, the 23rd July, 2020 S.O. 2421(E).—In exercise of the powers conferred by sub-section (3) of section 1 of the Consumer Protection Act, 2019 (35 of 2019), the Central Government hereby appoints the 24th day of July, 2020 as the date on which the following provisions of the said Act shall come into force, namely:- Chapter Sections I Definition Section 2 [clauses (4), (13), (14), (16), (40)] III Central Consumer Protection Authority Sections 10 to 27 (both inclusive) Sub-clause (iv) of clause (a) of sub-section (1) of section 58 IV Consumer Disputes Redressal Commission VII Offences and Penalties Sections 88, 89, 92 and 93. VIII Miscellaneous -Sections 94, 96, 97 and 99. -Clauses (f) to (m) of sub-section 2 and clauses (zg), (zh) and (zi) of sub–section 2 of Section 101 - Section 104"
+    },
+    {
+      "citation": "b04e2b5468e1490aed138793566e16837c27bd51297ab5e073b13498428025e6",
+      "metadata": {
+        "title": "Jurisdiction Rules 2021",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/232278_1732705029.pdf",
+        "sha256": "dd22dbfa7ac8bc0ef968765d6cd521ad7a29742afb071b9a919c164f83b765b7",
+        "retrieved_at": "2026-11-29T09:05:07.380954+00:00",
+        "version": "Jurisdiction Rules 2021",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 2",
+        "section": "Rule 4 ? State Commission jurisdiction"
+      },
+      "passage": "4. Jurisdiction of State Commission.—Subject to the other provisions of the Act and in pursuance of proviso to sub-clause (i) of clause (a) of sub-section (1) of section 47, the State Commission shall have jurisdiction to entertain complaints where the value of the goods or services paid as consideration exceeds fifty lakh but does not exceed two crore rupees."
+    },
+    {
+      "citation": "b5a91ab15197e514672b26dc2863026f51f1411488618a12a221b9e24550cedc",
+      "metadata": {
+        "title": "Consumer Protection Act 2019",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+        "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+        "retrieved_at": "2026-11-29T09:04:59.584094+00:00",
+        "version": "Consumer Protection Act 2019",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 28",
+        "section": "Section 69 ? limitation and condonation of delay"
+      },
+      "passage": "Limitation period. 69. (1) The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen. (2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period: Provided that no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay."
+    },
+    {
+      "citation": "bcc44068b0de18136ba6af6ed37d093276a2095682bd0fe1e3dbe66ce9dbc95a",
+      "metadata": {
+        "title": "E-Commerce Rules 2020",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+        "sha256": "3012b37f6f6dba2d29523abf10f43fbb3a503768e578ef0fa02e4b9e4593bd0c",
+        "retrieved_at": "2026-11-29T09:05:03.507675+00:00",
+        "version": "E-Commerce Rules 2020",
+        "applicability": "Selected original provisions as at 29 November 2026. The 2026 amendment commences on 1 January 2027.",
+        "location": "page 10",
+        "section": "Rule 6(3) ? returns and refunds"
+      },
+      "passage": "(3) No seller offering goods or services through a marketplace e-commerce entity shall refuse to take back goods, or withdraw or discontinue services purchased or agreed to be purchased, or refuse to refund consideration, if paid, if such goods or services are defective, deficient or spurious, or if the goods or services are not of the characteristics or features as advertised or as agreed to, or if such goods or services are delivered late from the stated delivery schedule: Provided that in the case of late delivery, this sub-rule shall not be applied if such late delivery was due to force majeure."
+    },
+    {
+      "citation": "bed10e1b9c316d522163e0996b75d34b1a0cddf62d68c1ce6e72443f591662e8",
+      "metadata": {
+        "title": "Commission Amendment Rules 2023",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CDRC%20Amendment%20Rules%202023-1_1732707073.pdf",
+        "sha256": "7984ef2f8f324a46a812705df17586f8f178826108d39c1ce0a9e3a145071f1c",
+        "retrieved_at": "2026-11-29T09:05:10.333013+00:00",
+        "version": "Commission Amendment Rules 2023",
+        "applicability": "Fee schedule substituted by G.S.R. 606(E); review for the snapshot date.",
+        "location": "page 3",
+        "section": "Rule 2 ? fee table continued"
+      },
+      "passage": "(8) Above Rupees Four Crore and upto Rupees Six Crore Rs. 4000 (9) Above Rupees Six Crore and upto Rupees Eight Crore Rs. 5000 (10) Above Rupees Eight Crore and upto Rupees Ten Crore Rs. 6000 (11) Above Rupees Ten Crore Rs. 7500”."
+    },
+    {
+      "citation": "bf0b395579aa377239b60b6c00be0df147de4c4df4cf3e8a4586a3f485dc10fb",
+      "metadata": {
+        "title": "Consumer Protection Act 2019",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+        "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+        "retrieved_at": "2026-11-29T09:04:59.584094+00:00",
+        "version": "Consumer Protection Act 2019",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 17",
+        "section": "Section 34(2) ? territorial jurisdiction"
+      },
+      "passage": "(2) A complaint shall be instituted in a District Commission within the local limits of whose jurisdiction,— (a) the opposite party or each of the opposite parties, where there are more than one, at the time of the institution of the complaint, ordinarily resides or carries on business or has a branch office or personally works for gain; or (b) any of the opposite parties, where there are more than one, at the time of the institution of the complaint, actually and voluntarily resides, or carries on business or has a branch office, or personally works for gain, provided that in such case the permission of the District Commission is given; or (c) the cause of action, wholly or in part, arises; or (d) the complainant resides or personally works for gain."
+    },
+    {
+      "citation": "c17313a0fe0326c815ec7bfaaf80694edcbad41bccb984e8bc6c506860d1cfd0",
+      "metadata": {
+        "title": "E-Commerce Amendment Rules 2021",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/Consumer%20Protection%20%28E-Commerce%29%20%28Amendment%29%20Rules%2C%202021_1732704241.pdf",
+        "sha256": "a7db1f7a8c900e0bc9c7fcb1f2921130ff85e6fac517fb5222efcf76cf559654",
+        "retrieved_at": "2026-11-29T09:05:06.116145+00:00",
+        "version": "E-Commerce Amendment Rules 2021",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 2",
+        "section": "Rule 2 substituting rule 4(1) ? nodal contact"
+      },
+      "passage": "1. (1) These rules may be called the Consumer Protection (E-Commerce) (Amendment) Rules, 2021. (2) They shall come into force on the date of their publication in the Official Gazette. 2. In the Consumer Protection (E-Commerce) Rules, 2020, in rule 4, for sub-rule (1), the following sub-rule shall be substituted, namely:-- “(1) where an e-commerce entity is a company incorporated under the Companies Act, 1956 (1 of 1956) or under the Companies Act, 2013 (18 of 2013) or a foreign company covered under clause (42) of section 2 of the Companies Act, 2013 (18 of 2013) or an office, branch or agency outside India owned or controlled by a person resident in India as provided in sub-clause (iv) of clause (v) of section 2 of the Foreign Exchange Management Act, 1999 (42 of 1999), it shall appoint a nodal officer or an alternate senior designated functionary who is resident in India, to ensure compliance with the provisions of the Act or the rules made thereunder.”"
+    },
+    {
+      "citation": "c9bb9a52d37ac5dc2991b3f5cd1c1d04bbb7a879096bc0bff3d8f1abb3e4b06e",
+      "metadata": {
+        "title": "E-Commerce corrigendum",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/Corrigendum%20to%20e%20commerce%20rules_1732704181.pdf",
+        "sha256": "47f56d66c0df51a58694acb8b2833714bd65a85bd781161535708dfa59fb2086",
+        "retrieved_at": "2026-11-29T09:05:03.924183+00:00",
+        "version": "E-Commerce corrigendum",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 1",
+        "section": "Correction of clause lettering"
+      },
+      "passage": "CORRIGENDUM New Delhi, the 4th August, 2020 G.S.R. 488(E).— In the notification of the Government of India, Ministry of Consumer Affairs, Food and Public Distribution, Department of Consumer Affairs, number G.S.R. 462 (E), dated the 23rd July, 2020, published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), dated 23rd July, 2020 (Issue No. 358), – (i) in page 8, in line 40, for “(क)”, read “(a)”; (ii) in page 8, in line 41, for “(ख)”, read “(b)”; (iii) in page 8, in line 42, for “(ग)”, read “(c)”; (iv) in page 8, in line 43, for “(घ)”, read “(d)”; (v) in page 9, in line 52, for “(ङ)”, read “(e)”; (vi) in page 10, in line 1, for “(च)”, read “(f)”;"
+    },
+    {
+      "citation": "c9eb9726a35545716df83bb61fe0e9c7e7a636015e91ed48580d21818642a3c6",
+      "metadata": {
+        "title": "e-Jagriti Consumer Complaint filing guide, March 2025",
+        "url": "https://e-jagriti.gov.in/static/media/CC_Filing.34e0fc5dd03b1d864cab.pdf",
+        "sha256": "9e666f13c725568493adc74879ed1bb1a2d53e5f56696d58253a8e996c0caf49",
+        "retrieved_at": "2026-11-29T09:05:16.408624+00:00",
+        "version": "e-Jagriti Consumer Complaint filing guide, March 2025",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 3",
+        "section": "Step 3 ? required documents and applicable fees"
+      },
+      "passage": "Step 3: Upon selecting \"Consumer Complaint” from the given case types, 3.1 : A list of required documents will be displayed. 3.2 : Review the applicable fee structure."
+    },
+    {
+      "citation": "cdfbc55e7b960308bd353bbe152a9bc78c5f51c865c12f6e77692aba0496d26e",
+      "metadata": {
+        "title": "E-Commerce Rules 2020",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+        "sha256": "3012b37f6f6dba2d29523abf10f43fbb3a503768e578ef0fa02e4b9e4593bd0c",
+        "retrieved_at": "2026-11-29T09:05:03.507675+00:00",
+        "version": "E-Commerce Rules 2020",
+        "applicability": "Selected original provisions as at 29 November 2026. The 2026 amendment commences on 1 January 2027.",
+        "location": "page 10",
+        "section": "Rule 6(1) ? duties of marketplace sellers"
+      },
+      "passage": "6. Duties of sellers on marketplace. – (1) No seller offering goods or services through a marketplace e-commerce entity shall adopt any unfair trade practice whether in the course of the offer on the e-commerce entity’s platform or otherwise."
+    },
+    {
+      "citation": "d66630d6edca984f9630125a97991d7eeebad79669903f697780bb9a47346a1e",
+      "metadata": {
+        "title": "e-Jagriti Consumer Complaint filing guide, March 2025",
+        "url": "https://e-jagriti.gov.in/static/media/CC_Filing.34e0fc5dd03b1d864cab.pdf",
+        "sha256": "9e666f13c725568493adc74879ed1bb1a2d53e5f56696d58253a8e996c0caf49",
+        "retrieved_at": "2026-11-29T09:05:16.408624+00:00",
+        "version": "e-Jagriti Consumer Complaint filing guide, March 2025",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 5",
+        "section": "Step 5 ? party details"
+      },
+      "passage": "Step 5 5.1: Enter the Complainant details. Select if applicable: Senior Citizen, Widow, Differently Abled, or Serious Ailments, and choose the address type (Present, Permanent, or Business). 5.2: Add the advocate from the list 5.3: Enter the Opposite Party details. 5.4: Click \"Next\" to proceed."
+    },
+    {
+      "citation": "d667c2f9f1245067e6bcff2e63085c66c6fc7be31cf4d1f3a924900b1d0eeeb7",
+      "metadata": {
+        "title": "E-Commerce Rules 2020",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+        "sha256": "3012b37f6f6dba2d29523abf10f43fbb3a503768e578ef0fa02e4b9e4593bd0c",
+        "retrieved_at": "2026-11-29T09:05:03.507675+00:00",
+        "version": "E-Commerce Rules 2020",
+        "applicability": "Selected original provisions as at 29 November 2026. The 2026 amendment commences on 1 January 2027.",
+        "location": "page 8",
+        "section": "Rule 4(4) ? grievance officer contact details"
+      },
+      "passage": "(4) Every e-commerce entity shall establish an adequate grievance redressal mechanism having regard to the number of grievances ordinarily received by such entity from India, and shall appoint a grievance officer for consumer grievance redressal, and shall display the name, contact details, and designation of such officer on its platform."
+    },
+    {
+      "citation": "d7f6dc27522f8c962a8565fb21527e4dc00deee1f385788e057bafc176b6314e",
+      "metadata": {
+        "title": "E-Commerce Rules 2020",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+        "sha256": "3012b37f6f6dba2d29523abf10f43fbb3a503768e578ef0fa02e4b9e4593bd0c",
+        "retrieved_at": "2026-11-29T09:05:03.507675+00:00",
+        "version": "E-Commerce Rules 2020",
+        "applicability": "Selected original provisions as at 29 November 2026. The 2026 amendment commences on 1 January 2027.",
+        "location": "page 10",
+        "section": "Rule 6(4) ? marketplace seller grievance officer"
+      },
+      "passage": "(4) Any seller offering goods or services through a marketplace e-commerce entity shall: (a) have a prior written contract with the respective e-commerce entity in order to undertake or solicit such sale or offer; (b) appoint a grievance officer for consumer grievance redressal and ensure that the grievance officer acknowledges the receipt of any consumer complaint within forty-eight hours and redresses the complaint within one month from the date of receipt of the complaint;"
+    },
+    {
+      "citation": "e76c87a9eee1d00448c06fe20b36384073ddd5faa981b599bda92caf17639c82",
+      "metadata": {
+        "title": "Commission Amendment Rules 2023",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CDRC%20Amendment%20Rules%202023-1_1732707073.pdf",
+        "sha256": "7984ef2f8f324a46a812705df17586f8f178826108d39c1ce0a9e3a145071f1c",
+        "retrieved_at": "2026-11-29T09:05:10.333013+00:00",
+        "version": "Commission Amendment Rules 2023",
+        "applicability": "Fee schedule substituted by G.S.R. 606(E); review for the snapshot date.",
+        "location": "page 2",
+        "section": "Rule 2 ? filing fees, rule 7(2) substituted table"
+      },
+      "passage": "1. (1) These rules may be called the Consumer Protection (Consumer Disputes Redressal Commissions) (Amendment) Rules, 2023. (2) They shall come into force on the date of their publication in the Official Gazette. 2. In the Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020, in rule 7, in sub-rule (2), for the Table, the following Table shall be substituted, namely:- “TABLE Sl. No. Value of goods or services paid as consideration Amount of fee payable (1) (2) (3) (1) Upto Rupees Five Lakh Nil (2) Above Rupees Five Lakh and upto Rupees Ten Lakh Rs. 200 (3) Above Rupees Ten Lakh and upto Rupees Twenty Lakh Rs. 400 (4) Above Rupees Twenty Lakh and upto Rupees Fifty Lakh Rs. 1000 (5) Above Rupees Fifty Lakh and upto Rupees One Crore Rs. 2000 (6) Above Rupees One Crore and upto Rupees Two Crore Rs. 2500 (7) Above Rupees Two Crore and upto Rupees Four Crore Rs. 3000"
+    },
+    {
+      "citation": "eae42da1c407eef633d0274cbd30ad6f828caf56948881a98bcee8119aa0a29b",
+      "metadata": {
+        "title": "E-Commerce Rules 2020",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+        "sha256": "3012b37f6f6dba2d29523abf10f43fbb3a503768e578ef0fa02e4b9e4593bd0c",
+        "retrieved_at": "2026-11-29T09:05:03.507675+00:00",
+        "version": "E-Commerce Rules 2020",
+        "applicability": "Selected original provisions as at 29 November 2026. The 2026 amendment commences on 1 January 2027.",
+        "location": "page 8",
+        "section": "Rule 4(3) ? unfair trade practice"
+      },
+      "passage": "(3) No e-commerce entity shall adopt any unfair trade practice, whether in the course of business on its platform or otherwise."
+    },
+    {
+      "citation": "ed263928aec7333d8711b88930f8e5e42ecfa970e8ad9d283902301729b2ff5b",
+      "metadata": {
+        "title": "e-Jagriti Consumer Complaint filing guide, March 2025",
+        "url": "https://e-jagriti.gov.in/static/media/CC_Filing.34e0fc5dd03b1d864cab.pdf",
+        "sha256": "9e666f13c725568493adc74879ed1bb1a2d53e5f56696d58253a8e996c0caf49",
+        "retrieved_at": "2026-11-29T09:05:16.408624+00:00",
+        "version": "e-Jagriti Consumer Complaint filing guide, March 2025",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 10",
+        "section": "Step 8 ? document upload"
+      },
+      "passage": "Step 8: 8.1: Upload the required documents i.e Index, Proforma, Synopsis, Memo of Parties, Notarized Affidavit and Vakalatnama. 8.2: Upload Annexures (with appropriate title) or IA Application 8.3: Click \"Next\" to proceed."
+    },
+    {
+      "citation": "ed5f0ca384d770943447aeda9360a9746b5557c5b7df90f08b8bf8bacecdb771",
+      "metadata": {
+        "title": "Jurisdiction Rules 2021",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/232278_1732705029.pdf",
+        "sha256": "dd22dbfa7ac8bc0ef968765d6cd521ad7a29742afb071b9a919c164f83b765b7",
+        "retrieved_at": "2026-11-29T09:05:07.380954+00:00",
+        "version": "Jurisdiction Rules 2021",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 2",
+        "section": "Rule 3 ? District Commission jurisdiction"
+      },
+      "passage": "3. Jurisdiction of District Commission.—Subject to the other provisions of the Act and in pursuance of proviso to sub-section (1) of section 34 of the Act, the District Commission shall have jurisdiction to entertain complaints where the value of the goods or services paid as consideration does not exceed fifty lakh rupees."
+    },
+    {
+      "citation": "f53bed5476760ba443f6291b3bb2ab9f3be7e7e1fa4ddb3db2d2e30e24b2825f",
+      "metadata": {
+        "title": "Consumer Protection Act 2019",
+        "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+        "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+        "retrieved_at": "2026-11-29T09:04:59.584094+00:00",
+        "version": "Consumer Protection Act 2019",
+        "applicability": "Source review snapshot of 29 November 2026.",
+        "location": "page 3",
+        "section": "Section 2(8) ? consumer dispute"
+      },
+      "passage": "(8) \"consumer dispute\" means a dispute where the person against whom a complaint has been made, denies or disputes the allegations contained in the complaint;"
+    }
+  ]
+}

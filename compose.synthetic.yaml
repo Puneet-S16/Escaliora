@@ -1,0 +1,16 @@
+services:
+  synthetic-evaluator:
+    profiles: ["synthetic"]
+    image: escaliora-api:local
+    build:
+      context: ./backend
+      target: runtime
+    entrypoint: ["python", "-m", "app.evaluate", "/bench"]
+    volumes:
+      - ./.evaluation/phase3:/bench
+    environment:
+      LLM_PROVIDER: ${LLM_PROVIDER:-local}
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_TIMEOUT_SECONDS: ${LLM_TIMEOUT_SECONDS:-60}

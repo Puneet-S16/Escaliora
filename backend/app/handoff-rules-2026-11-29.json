@@ -1,0 +1,253 @@
+{
+  "verified_on": "2026-11-29",
+  "nch": {
+    "chat_order_observed_on": "2026-11-02",
+    "options_observed_on": "2026-11-28",
+    "option_source": "nch_options.json",
+    "partial_lists": true,
+    "steps": [
+      "Open WhatsApp",
+      "Choose language and Register Grievance",
+      "Confirm details",
+      "Confirm product value",
+      "Copy description",
+      "Review documents",
+      "Choose expected resolution",
+      "Confirm company complaint and reference",
+      "Save grievance number"
+    ],
+    "whatsapp": "https://wa.me/918800001915?text=Hello",
+    "registration": "https://consumerhelpline.gov.in",
+    "email": "nch-ca@gov.in",
+    "contact_source": {
+      "url": "https://consumerhelpline.gov.in/public/contact",
+      "sha256": "2801d99535052f6ee8b8ae938f37ba6d4ea2958dced520e9c18b51d6336ea7a3",
+      "location": "Email ID"
+    },
+    "max_files": 3,
+    "max_file_bytes": 3000000,
+    "extensions": [
+      "png",
+      "jpg",
+      "jpeg",
+      "doc",
+      "pdf"
+    ],
+    "value_bands": [
+      "Less than 100",
+      "Between 100-1000",
+      "Between 1000-10000",
+      "Between 10000-100000",
+      "Between 100000-1000000",
+      "Between 10 lac - 1 crore",
+      "Greater than 1 crore"
+    ],
+    "boundaries_inr": [
+      100,
+      1000,
+      10000,
+      100000,
+      1000000,
+      10000000
+    ],
+    "form_fields": [
+      "Company",
+      "Industry",
+      "Category",
+      "Nature of Grievance",
+      "Purchase State",
+      "Purchase District"
+    ],
+    "expectation": [
+      "Refund",
+      "Replacement",
+      "Services",
+      "Compensation",
+      "Feedback for company",
+      "Other"
+    ],
+    "industries": [
+      "Advertisements",
+      "Agency Services",
+      "Agriculture",
+      "Airlines",
+      "Automobiles",
+      "Banking",
+      "Broadband & Internet",
+      "Consumer Durables",
+      "Courier & Cargo",
+      "Digital Payment Modes",
+      "Direct Selling",
+      "Drugs & Cosmetics",
+      "DTH and Cable",
+      "E- Commerce",
+      "Electricity",
+      "Electronics Products",
+      "FMCG",
+      "Food",
+      "General Enquiry",
+      "General Insurance",
+      "Govt. Transport",
+      "GST",
+      "Health Services",
+      "Higher Education",
+      "Legal Metrology",
+      "Life Insurance",
+      "NBFCs",
+      "Packers and Movers",
+      "Petroleum",
+      "Postal",
+      "Private Education",
+      "Public Distribution System",
+      "Publications",
+      "Railways",
+      "Real Estate",
+      "Retail Outlets",
+      "School Education",
+      "Shares and Securities",
+      "Standards",
+      "Telecom",
+      "Travel & Tourism"
+    ],
+    "categories": {
+      "E- Commerce": [
+        "Online Shopping",
+        "Tele Shopping",
+        "E- Commerce - Others"
+      ],
+      "Food": [
+        "Online Food Order/aggregators/Delivery/Takeway",
+        "Food Outlet",
+        "Sitting / Dining (Hotel / Restaurants)",
+        "Canteen & Mess - School / colleges / Offices",
+        "Local Vendor - Food Cart / Van/Road Side vendor /Food Van /Dhaba",
+        "Packaged Food Products",
+        "Online Grocery App",
+        "Unlablelled Agri product/Milk /Meat/ Poultry",
+        "Perishables - Shelflife (24*7) Product / Bakery Product",
+        "Food - Others"
+      ]
+    },
+    "nature_options": [
+      "Account Blocked/Service Barred",
+      "Amount Debited but Not Credited to Beneficiary",
+      "Amount Debited Without Consumer Consent",
+      "Bill/Invoice Copy Not Provided",
+      "Charging More than MRP",
+      "Country of Origin of Product wrongly Provided (Out of India Product)",
+      "Customer Support details not available on company website or public domain",
+      "Deficiency in Services (Customer Service Issue)",
+      "Delay in Delivery of Product",
+      "Delivery of Defective / Damaged Product",
+      "Delivery of Wrong Product",
+      "Fake Review on company Website Related product/services",
+      "Fraudulent activities : online transactions /scam calls/ deceptive purchases on social media platform",
+      "Fraudulent listings of e-commerce sites on OLX/Quikr/Social Media Platform",
+      "Gift Card / Coupon/Voucher/Coin Redeem Issue",
+      "Non-Delivery of Product",
+      "Promised Gift / Cash Back / Coupon/Voucher/Coin Not Given",
+      "Paid Amount not Refunded",
+      "Product / Product Accessories Missing",
+      "Replacement / Refund not provided - As per policy",
+      "Sale of Spurious /Selling Fake/duplicate/counterfeit product",
+      "Wrong information or specification mentioned on Website",
+      "Sector Enquiry",
+      "Others",
+      "Platform Fee/ Handling Charges/ Shipping / Delivery Amount Charged",
+      "Installation Services not provided by Company",
+      "Misbehaved by Delivery Agent"
+    ],
+    "partial_label_note": "One marketplace category was truncated in the screenshot. Enter the full option shown in WhatsApp.",
+    "nature_scope_note": "The industry mapping for the observed grievance labels is unconfirmed."
+  },
+  "ejagriti": {
+    "portal": "https://e-jagriti.gov.in",
+    "guide": {
+      "url": "https://e-jagriti.gov.in/static/media/CC_Filing.34e0fc5dd03b1d864cab.pdf",
+      "sha256": "9e666f13c725568493adc74879ed1bb1a2d53e5f56696d58253a8e996c0caf49",
+      "location": "pages 3 and 10"
+    },
+    "upload_fields": [
+      "Index",
+      "Filing proforma",
+      "Synopsis with dates and events",
+      "Memo of parties",
+      "Complaint with notarised affidavit"
+    ],
+    "additional_fields": [
+      "Annexures",
+      "Interlocutory application",
+      "Vakalatnama"
+    ],
+    "displayed_upload_format": "pdf",
+    "displayed_max_file_bytes": 25000000,
+    "jurisdiction_basis": "Consideration paid for goods or services",
+    "commission_upper_inr_inclusive": {
+      "District": 5000000,
+      "State": 20000000,
+      "National": null
+    },
+    "jurisdiction_source": {
+      "url": "https://consumeraffairs.gov.in/public/upload/files/232278_1732705029.pdf",
+      "sha256": "dd22dbfa7ac8bc0ef968765d6cd521ad7a29742afb071b9a919c164f83b765b7",
+      "location": "page 2, rules 3 to 5"
+    },
+    "fee_bands_upper_inr_inclusive_and_fee_inr": [
+      [
+        500000,
+        0
+      ],
+      [
+        1000000,
+        200
+      ],
+      [
+        2000000,
+        400
+      ],
+      [
+        5000000,
+        1000
+      ],
+      [
+        10000000,
+        2000
+      ],
+      [
+        20000000,
+        2500
+      ],
+      [
+        40000000,
+        3000
+      ],
+      [
+        60000000,
+        4000
+      ],
+      [
+        80000000,
+        5000
+      ],
+      [
+        100000000,
+        6000
+      ],
+      [
+        null,
+        7500
+      ]
+    ],
+    "fee_source": {
+      "url": "https://consumeraffairs.gov.in/public/upload/files/CDRC%20Amendment%20Rules%202023-1_1732707073.pdf",
+      "sha256": "7984ef2f8f324a46a812705df17586f8f178826108d39c1ce0a9e3a145071f1c",
+      "location": "page 2, substituted fee table"
+    },
+    "limitation": "Section 69 generally allows two years from the cause of action. The Commission may admit a delayed complaint on sufficient cause and must record its reasons.",
+    "limitation_source": {
+      "url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+      "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+      "location": "page 28, section 69"
+    }
+  }
+}

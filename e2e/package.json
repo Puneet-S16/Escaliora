@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"showcase":"node showcase.cjs"},"devDependencies":{"playwright":"1.62.1"}}

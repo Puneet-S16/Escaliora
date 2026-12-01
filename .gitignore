@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.next/
+node_modules/
+playwright-report/
+test-results/
+*.log
+*.tsbuildinfo
+next-env.d.ts
+.evaluation/
+/private-backups/

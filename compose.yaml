@@ -1,0 +1,111 @@
+name: escaliora
+
+x-database-variables: &database-variables
+  POSTGRES_DB: ${POSTGRES_DB:-escaliora}
+  POSTGRES_USER: ${POSTGRES_USER:-escaliora}
+  POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run python scripts/init_env.py or configure POSTGRES_PASSWORD}
+
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg17
+    environment: *database-variables
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  migrate:
+    image: escaliora-api:local
+    build:
+      context: ./backend
+      target: runtime
+    environment: *database-variables
+    command: ["alembic", "upgrade", "head"]
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    image: escaliora-api:local
+    build:
+      context: ./backend
+      target: runtime
+    environment:
+      <<: *database-variables
+      APP_ENV: development
+      APP_ORIGIN: ${APP_ORIGIN:-http://localhost:3000}
+      SESSION_SECRET: ${SESSION_SECRET:?Run python scripts/init_env.py or configure SESSION_SECRET}
+      SECURE_COOKIES: "false"
+      PRIVATE_STORAGE_ROOT: /var/lib/escaliora/private
+      LOCAL_OCR_LANGUAGE: ${LOCAL_OCR_LANGUAGE:-eng}
+      MAX_EVIDENCE_BYTES: ${MAX_EVIDENCE_BYTES:-20971520}
+    volumes:
+      - evidence:/var/lib/escaliora
+      - models:/var/cache/escaliora-models
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/ready', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+
+  worker:
+    image: escaliora-api:local
+    build:
+      context: ./backend
+      target: runtime
+    command: ["python", "-m", "app.worker"]
+    environment: *database-variables
+    restart: unless-stopped
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      mailpit:
+        condition: service_started
+
+  frontend:
+    build:
+      context: ./frontend
+    environment:
+      INTERNAL_API_ORIGIN: http://api:8000
+      MAX_EVIDENCE_BYTES: ${MAX_EVIDENCE_BYTES:-20971520}
+    ports:
+      - "127.0.0.1:${APP_PORT:-3000}:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+
+  mailpit:
+    image: axllent/mailpit:v1.27.4
+    ports:
+      - "127.0.0.1:${MAILPIT_UI_PORT:-8025}:8025"
+
+  tests:
+    profiles: ["test"]
+    build:
+      context: ./backend
+      target: test
+    environment:
+      <<: *database-variables
+      POSTGRES_DB: ${TEST_POSTGRES_DB:-escaliora_test}
+      AUTH_TEST_DATABASE: postgresql
+    volumes:
+      - models:/var/cache/escaliora-models
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  models:
+  postgres:
+  evidence:

@@ -1,0 +1,37 @@
+name: Verify
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  foundation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lint Python
+        run: |
+          python -m pip install ruff==0.17.3
+          python -m ruff check --config backend/pyproject.toml backend scripts
+          python -m ruff format --check --config backend/pyproject.toml backend scripts
+      - name: Start from fresh Compose volumes
+        run: |
+          python scripts/init_env.py
+          docker compose up --build --wait --wait-timeout 150
+      - name: Test authentication with PostgreSQL
+        run: |
+          docker compose exec -T db createdb -U escaliora escaliora_test
+          docker compose --profile test run --build --rm tests
+          python scripts/smoke_foundation.py
+          python scripts/smoke_evidence.py
+      - name: Service status
+        if: always()
+        run: docker compose ps -a
+      - name: Stop test containers
+        if: always()
+        run: docker compose down -v
